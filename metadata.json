@@ -1,0 +1,5 @@
+{
+  "name": "SocialGenius",
+  "description": "A cross-platform social media content generator that creates tailored posts and images for LinkedIn, Twitter, and Instagram using Gemini.",
+  "requestFramePermissions": []
+}
